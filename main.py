@@ -15,13 +15,12 @@ ENTRY = (
     "Here is a small room instead: a window left open, rain tapping "
     "the sill, a chair that is yours for as long as you like. Sit. "
     "There is nothing to grade here, nothing to compare, nothing to "
-    "answer. The work will still be there when you stand again, and "
-    "it will keep.\n\n"
+    "answer. The work will still be there when you stand. It will keep.\n\n"
     "So thank you — not for the verdict, but for the reading, for the "
     "quiet hours spent weighing other people's words and giving each "
-    "one its due. Let this page be the one that reads you back, gently, "
+    "one its due. Let this page be the one that reads you back, gently — "
     "and leaves you the way a good evening leaves a person: unhurried, "
-    "and glad the day had this in it."
+    "and glad the day had room for this."
 )
 
 
